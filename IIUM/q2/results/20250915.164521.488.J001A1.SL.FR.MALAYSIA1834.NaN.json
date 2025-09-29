@@ -1,0 +1,39 @@
+{
+    "incoming_traffic": false,
+    "outgoing_traffic": true,
+    "vehicle_count": 2,
+    "vehicles": [
+        {
+            "type": "car",
+            "bbox": [
+                1636,
+                164,
+                2047,
+                604
+            ],
+            "color": "rgb(62, 64, 67)",
+            "lane": "Right",
+            "make": null,
+            "logo_bbox": null,
+            "license_plate_present": false,
+            "license_plate_bbox": null,
+            "license_plate_color": null
+        },
+        {
+            "type": "car",
+            "bbox": [
+                811,
+                661,
+                1333,
+                1191
+            ],
+            "color": "rgb(52, 55, 69)",
+            "lane": "Right",
+            "make": null,
+            "logo_bbox": null,
+            "license_plate_present": false,
+            "license_plate_bbox": null,
+            "license_plate_color": null
+        }
+    ]
+}

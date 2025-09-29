@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# Keep outputs included; using result/ for collected artifacts now
+# Do not ignore generated results so they can be submitted

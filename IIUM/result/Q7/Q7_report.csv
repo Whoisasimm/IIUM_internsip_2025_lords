@@ -1,0 +1,28 @@
+filename,prediction,probability
+001.jpg,beagle,0.2501
+002.jpg,Labrador retriever,0.1974
+003.jpg,golden retriever,0.3514
+004.jpg,Labrador retriever,0.5145
+005.jpg,golden retriever,0.3160
+006.jpg,golden retriever,0.3794
+007.jpg,redbone,0.1377
+008.jpg,Labrador retriever,0.3337
+009.jpg,Labrador retriever,0.6064
+010.jpg,Rhodesian ridgeback,0.4718
+011.jpg,carousel,0.1087
+012.jpg,briard,0.3946
+013.jpg,Afghan hound,0.2647
+014.jpg,tiger,0.3384
+015.jpg,Pomeranian,0.1347
+016.jpg,Sussex spaniel,0.0814
+017.jpg,Bedlington terrier,0.2195
+018.jpg,tiger shark,0.1568
+019.jpg,Tibetan mastiff,0.2806
+020.jpg,peacock,0.3379
+021.jpg,zebra,0.4462
+022.jpg,Egyptian cat,0.5252
+023.jpg,Egyptian cat,0.2824
+024.jpg,tabby,0.3326
+025.jpg,tiger cat,0.2366
+026.jpg,tabby,0.3245
+027.jpg,tiger cat,0.1933

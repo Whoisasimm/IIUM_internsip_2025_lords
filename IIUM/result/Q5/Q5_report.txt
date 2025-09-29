@@ -1,0 +1,19 @@
+String Similarity Report
+========================
+
+String 1: 452654 (Length: 6)
+String 2: 2256314 (Length: 7)
+
+Total Matches: 1
+Total Mismatches: 6
+Similarity: 14.29%
+
+Character-by-Character Comparison:
+----------------------------------
+Pos 1: 4 vs 2 → ✗
+Pos 2: 5 vs 2 → ✗
+Pos 3: 2 vs 5 → ✗
+Pos 4: 6 vs 6 → ✓
+Pos 5: 5 vs 3 → ✗
+Pos 6: 4 vs 1 → ✗
+Pos 7: - vs 4 → ✗
